@@ -1,0 +1,10 @@
+*.exe
+Games.txt
+*.options
+*.idle
+Lighting.txt
+CoolBoost.txt
+Gpu.txt
+AcerApp.txt
+Restore.pending
+LastError.txt
