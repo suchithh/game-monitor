@@ -1,6 +1,6 @@
-# Game Monitor
+# Game Monitor for Acer PredatorSense
 
-A small Windows tray app for checking CPU and NVIDIA GPU load while you play. The panel shows GPU temperature and the session's minimum and maximum. It uses a standalone window, so use borderless mode if exclusive fullscreen covers it.
+A lightweight Windows tray app built for Acer Predator laptops that use PredatorSense. It can switch CoolBoost, GPU presets, and keyboard lighting when your selected games start and exit. The monitoring panel shows CPU and NVIDIA GPU load while you play. The panel shows GPU temperature and the session's minimum and maximum. It uses a standalone window, so use borderless mode if exclusive fullscreen covers it.
 
 ## Install
 
